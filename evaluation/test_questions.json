@@ -1,0 +1,22 @@
+[
+  {
+    "question": "What is RAG?",
+    "relevant_keywords": ["retrieval", "generation"]
+  },
+  {
+    "question": "What are embeddings?",
+    "relevant_keywords": ["vectors", "meaning"]
+  },
+  {
+    "question": "What is a vector database?",
+    "relevant_keywords": ["vectors", "search"]
+  },
+  {
+    "question": "What is semantic search?",
+    "relevant_keywords": ["meaning", "similarity"]
+  },
+  {
+    "question": "What is an LLM?",
+    "relevant_keywords": ["language", "model"]
+  }
+]

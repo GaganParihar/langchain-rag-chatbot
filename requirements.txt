@@ -1,0 +1,3 @@
+pip install --upgrade pip
+pip install langchain langchain-core langchain-text-splitters langchain-chroma langchain-huggingface chromadb sentence-transformers transformers torch sentencepiece pypdf python-docx
+
